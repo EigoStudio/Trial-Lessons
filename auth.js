@@ -1,5 +1,5 @@
 (function() {
-    const SECRET_CODE = "trial";
+    const SECRET_CODE = "santa";
     const userInput = prompt("パスコードを入力してください:");
 
     if (userInput !== SECRET_CODE) {
